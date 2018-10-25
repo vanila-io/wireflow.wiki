@@ -24,7 +24,7 @@ meteor npm install -g yarn node-gyp
 
 ## Install other dependencies
 ```
-meteor yarn
+meteor yarn --ignore-optional
 ```
 
 ## Start the app
